@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MyMultimediaArchive: Image, GIF &amp; Video Collections</title>
-<meta name="description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
+<title data-i18n="meta.title">MyMultimediaArchive: Image, GIF &amp; Video Collections</title>
+<meta name="description" data-i18n-content="meta.description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFF8F7">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181114">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -53,6 +53,9 @@
   .topbar nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;align-items:center}
   .topbar nav a{color:var(--md-on-surface-variant);text-decoration:none;padding:8px 12px;border-radius:9999px}
   .topbar nav a:hover{background:var(--md-surface-container-high);color:var(--md-on-surface)}
+  .topbar nav select{font:inherit;font-size:14px;font-weight:500;color:var(--md-on-surface-variant);background:var(--md-surface-container);border:1px solid var(--md-outline-variant);border-radius:9999px;padding-block:7px;padding-inline-start:16px;padding-inline-end:36px;cursor:pointer;max-width:190px;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%238A919E' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:14px;background-position:right 14px center}
+  [dir="rtl"] .topbar nav select{background-position:left 14px center}
+  .topbar nav a svg{width:16px;height:16px;vertical-align:-3px;margin-right:5px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 24px;border-radius:9999px;
     font-size:14px;line-height:20px;font-weight:500;letter-spacing:.1px;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;font-family:inherit}
   .btn.filled{background:var(--md-primary);color:var(--md-on-primary)}
@@ -115,6 +118,10 @@
   @media (max-width:640px){
     section{padding-top:56px} footer{margin-top:64px}
     .topbar nav a.label-l{display:none}
+    .topbar-in{flex-wrap:wrap}
+    .topbar nav select{max-width:150px}
+    .topbar nav a[href="https://alltabteam.github.io/alltab-extensions/"]{display:inline-flex;align-items:center;font-size:0;line-height:0}
+    .topbar nav a[href="https://alltabteam.github.io/alltab-extensions/"] svg{width:20px;height:20px;flex:none;margin-right:0}
   }
 
   .zoomable{cursor:zoom-in}
@@ -130,17 +137,17 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AllTab">
 <meta property="og:title" content="MyMultimediaArchive">
-<meta property="og:description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
+<meta property="og:description" data-i18n-content="meta.description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
 <meta property="og:url" content="https://alltabteam.github.io/mymultimediaarchive/">
 <meta property="og:image" content="https://alltabteam.github.io/mymultimediaarchive/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="MyMultimediaArchive: Your media, beautifully kept">
+<meta property="og:image:alt" data-i18n-content="meta.og_alt" content="MyMultimediaArchive: Your media, beautifully kept">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MyMultimediaArchive">
-<meta name="twitter:description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
+<meta name="twitter:description" data-i18n-content="meta.description" content="MyMultimediaArchive saves images, GIFs and videos into collections with hover zoom, tags and a fully local library. No account, no uploads, ever.">
 <meta name="twitter:image" content="https://alltabteam.github.io/mymultimediaarchive/assets/og-image.png">
-<meta name="twitter:image:alt" content="MyMultimediaArchive: Your media, beautifully kept">
+<meta name="twitter:image:alt" data-i18n-content="meta.og_alt" content="MyMultimediaArchive: Your media, beautifully kept">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -185,10 +192,26 @@
     <img src="assets/favicon-32.png" alt="" width="36" height="36">
     <span class="title-m">MyMultimediaArchive</span>
     <nav>
-      <a class="label-l" href="#gallery">Gallery</a>
-      <a class="label-l" href="#features">Features</a>
-      <a class="label-l" href="#privacy">Privacy</a>
-      <a class="label-l" href="#support">Support</a>
+      <a class="label-l" data-i18n="nav.gallery" href="#gallery">Gallery</a>
+      <a class="label-l" data-i18n="nav.features" href="#features">Features</a>
+      <a class="label-l" data-i18n="nav.privacy" href="#privacy">Privacy</a>
+      <a class="label-l" data-i18n="nav.support" href="#support">Support</a>
+      <a class="label-l" href="https://alltabteam.github.io/alltab-extensions/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>AllTab Labs</a>
+      <select id="lang-select" data-i18n-aria="a11y.select_language" aria-label="Select language">
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="pt">Português</option>
+        <option value="de">Deutsch</option>
+        <option value="zh">中文</option>
+        <option value="ja">日本語</option>
+        <option value="ru">Русский</option>
+        <option value="hi">हिन्दी</option>
+        <option value="ar">العربية</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="bn">বাংলা</option>
+        <option value="ur">اردو</option>
+      </select>
     </nav>
   </div>
 </header>
@@ -199,87 +222,87 @@
     <div class="hero-box">
       <div>
         <div class="eyebrow-row">
-          <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>Image, GIF &amp; video collections</span>
+          <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg><span data-i18n="hero.chip">Image, GIF &amp; video collections</span></span>
         </div>
-        <h1 class="display">Your media, beautifully kept.</h1>
-        <p class="tag body-l onvar">Archive images, GIFs and videos from any page into collections that live on your device, with a hover magnifier so nothing stays a mystery thumbnail.</p>
+        <h1 class="display" data-i18n="hero.title">Your media, beautifully kept.</h1>
+        <p class="tag body-l onvar" data-i18n="hero.tag">Archive images, GIFs and videos from any page into collections that live on your device, with a hover magnifier so nothing stays a mystery thumbnail.</p>
         <div class="btn-row">
-          <a class="btn filled" href="#gallery">See it in action</a>
-          <a class="btn tonal" href="#features">Explore features</a>
+          <a class="btn filled" data-i18n="hero.cta_action" href="#gallery">See it in action</a>
+          <a class="btn tonal" data-i18n="hero.cta_features" href="#features">Explore features</a>
         </div>
         <div class="chips">
-          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Local library</span>
-          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Hover zoom</span>
-          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No uploads</span>
+          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hero.chip_local">Local library</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hero.chip_zoom">Hover zoom</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="hero.chip_no_uploads">No uploads</span></span>
         </div>
       </div>
       <div>
         <div class="zoom-frame" id="zoomFrame">
-          <img class="zoomable" title="Click to enlarge" id="zoomImg" src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800">
-          <span class="zoom-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M11 8v6M8 11h6"/></svg>Hover to zoom, like in the extension</span>
+          <img class="zoomable" title="Click to enlarge" data-i18n-title="a11y.click_to_enlarge" data-i18n-alt="img.collections_alt" id="zoomImg" src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800">
+          <span class="zoom-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M11 8v6M8 11h6"/></svg><span data-i18n="hero.zoom_hint">Hover to zoom, like in the extension</span></span>
         </div>
-        <p class="body-m onvar" style="margin:10px 2px 0">Move your pointer over the screenshot to magnify it, just like the extension’s hover zoom on any image or GIF.</p>
+        <p class="body-m onvar" data-i18n="hero.zoom_caption" style="margin:10px 2px 0">Move your pointer over the screenshot to magnify it, just like the extension’s hover zoom on any image or GIF.</p>
       </div>
     </div>
   </div>
 
   <section id="gallery">
     <div class="section-head">
-      <h2 class="headline-m">From the library</h2>
-      <p class="body-l onvar">Collections and archived items, everything stored locally, organized your way.</p>
+      <h2 class="headline-m" data-i18n="gallery.title">From the library</h2>
+      <p class="body-l onvar" data-i18n="gallery.sub">Collections and archived items, everything stored locally, organized your way.</p>
     </div>
     <div class="gallery">
-      <figure class="tile"><img class="zoomable" title="Click to enlarge" src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Collections, your local library at a glance</figcaption></figure>
-      <figure class="tile"><img class="zoomable" title="Click to enlarge" src="assets/02-items.png" alt="MyMultimediaArchive items grid" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Items, archived media with thumbnails</figcaption></figure>
+      <figure class="tile"><img class="zoomable" title="Click to enlarge" data-i18n-title="a11y.click_to_enlarge" data-i18n-alt="img.collections_alt" src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar" data-i18n="gallery.cap_collections">Collections, your local library at a glance</figcaption></figure>
+      <figure class="tile"><img class="zoomable" title="Click to enlarge" data-i18n-title="a11y.click_to_enlarge" data-i18n-alt="img.items_alt" src="assets/02-items.png" alt="MyMultimediaArchive items grid" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar" data-i18n="gallery.cap_items">Items, archived media with thumbnails</figcaption></figure>
     </div>
   </section>
 
   <section id="features">
     <div class="section-head">
-      <h2 class="headline-m">Made for collectors</h2>
-      <p class="body-l onvar">No cloud, no account, just your media, organized and close at hand.</p>
+      <h2 class="headline-m" data-i18n="features.title">Made for collectors</h2>
+      <p class="body-l onvar" data-i18n="features.sub">No cloud, no account, just your media, organized and close at hand.</p>
     </div>
     <div class="cards">
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
         <div>
-          <h3 class="title-m">Collections that make sense</h3>
-          <p class="body-m onvar">Organize images, GIFs and videos into collections with smart categories and a clean library view.</p>
+          <h3 class="title-m" data-i18n="features.c1_title">Collections that make sense</h3>
+          <p class="body-m onvar" data-i18n="features.c1_text">Organize images, GIFs and videos into collections with smart categories and a clean library view.</p>
         </div>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M11 8v6M8 11h6"/></svg></div>
         <div>
-          <h3 class="title-m">Hover magnifier</h3>
-          <p class="body-m onvar">Preview any image or GIF bigger right where it is, no clicking through pages.</p>
+          <h3 class="title-m" data-i18n="features.c2_title">Hover magnifier</h3>
+          <p class="body-m onvar" data-i18n="features.c2_text">Preview any image or GIF bigger right where it is, no clicking through pages.</p>
         </div>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M4 12h16"/></svg></div>
         <div>
-          <h3 class="title-m">Page scanner</h3>
-          <p class="body-m onvar">Scan the current tab and archive its media in one go, with thumbnails ready to browse.</p>
+          <h3 class="title-m" data-i18n="features.c3_title">Page scanner</h3>
+          <p class="body-m onvar" data-i18n="features.c3_text">Scan the current tab and archive its media in one go, with thumbnails ready to browse.</p>
         </div>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg></div>
         <div>
-          <h3 class="title-m">Right-click archiving</h3>
-          <p class="body-m onvar">Save from the context menu or capture the current tab on request.</p>
+          <h3 class="title-m" data-i18n="features.c4_title">Right-click archiving</h3>
+          <p class="body-m onvar" data-i18n="features.c4_text">Save from the context menu or capture the current tab on request.</p>
         </div>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></div>
         <div>
-          <h3 class="title-m">Sidebar library</h3>
-          <p class="body-m onvar">Browse and manage your whole archive from the side panel, without leaving the page.</p>
+          <h3 class="title-m" data-i18n="features.c5_title">Sidebar library</h3>
+          <p class="body-m onvar" data-i18n="features.c5_text">Browse and manage your whole archive from the side panel, without leaving the page.</p>
         </div>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div>
-          <h3 class="title-m">Yours, and only yours</h3>
-          <p class="body-m onvar">Everything is stored locally in your browser. Nothing is uploaded: there is no cloud library.</p>
+          <h3 class="title-m" data-i18n="features.c6_title">Yours, and only yours</h3>
+          <p class="body-m onvar" data-i18n="features.c6_text">Everything is stored locally in your browser. Nothing is uploaded: there is no cloud library.</p>
         </div>
       </div>
     </div>
@@ -287,19 +310,19 @@
 
   <section id="privacy">
     <div class="section-head" style="margin-bottom:16px">
-      <h2 class="headline-m">Privacy</h2>
+      <h2 class="headline-m" data-i18n="nav.privacy">Privacy</h2>
     </div>
-    <p class="body-l onvar" style="max-width:44rem">MyMultimediaArchive reads media only from the page you act on, and stores your library locally on your device. Nothing is uploaded anywhere. Read the full <a href="https://alltabteam.github.io/extensions-privacy/#mymultimediaarchive">privacy policy</a>.</p>
+    <p class="body-l onvar" data-i18n="privacy.text" style="max-width:44rem">MyMultimediaArchive reads media only from the page you act on, and stores your library locally on your device. Nothing is uploaded anywhere. Read the full <a href="https://alltabteam.github.io/extensions-privacy/#mymultimediaarchive">privacy policy</a>.</p>
   </section>
 
   <section>
     <div class="promo">
-      <h2 class="headline-s">More from AllTab</h2>
-      <p class="body-l">AllTab is the all-in-one tab and session manager for Chrome: organize your tabs, save sessions and restore them whenever you need. Made by the same team.</p>
+      <h2 class="headline-s" data-i18n="promo.title">More from AllTab</h2>
+      <p class="body-l" data-i18n="promo.text">AllTab is the all-in-one tab and session manager for Chrome: organize your tabs, save sessions and restore them whenever you need. Made by the same team.</p>
       <div class="btn-row">
-        <a class="btn filled" href="https://alltab.pages.dev/">Visit the AllTab website</a>
-        <a class="btn on-tonal-outlined" href="https://chromewebstore.google.com/detail/ipgjkljonmehebcgcbinidmlcioabdog">AllTab on the Chrome Web Store</a>
-        <a class="btn on-tonal-outlined" href="https://alltab.pages.dev/donate.html">♥ Donate to AllTab</a>
+        <a class="btn filled" data-i18n="promo.btn_website" href="https://alltab.pages.dev/">Visit the AllTab website</a>
+        <a class="btn on-tonal-outlined" data-i18n="promo.btn_store" href="https://chromewebstore.google.com/detail/ipgjkljonmehebcgcbinidmlcioabdog">AllTab on the Chrome Web Store</a>
+        <a class="btn on-tonal-outlined" data-i18n="promo.btn_donate" href="https://alltab.pages.dev/donate.html">♥ Donate to AllTab</a>
       </div>
     </div>
   </section>
@@ -314,31 +337,31 @@
           <img src="assets/favicon-32.png" alt="" width="36" height="36">
           <span class="title-m">MyMultimediaArchive</span>
         </div>
-        <p class="body-m onvar" style="margin:12px 0 0;max-width:20rem">Archive images, GIFs and videos into collections, with hover zoom and a local library.</p>
+        <p class="body-m onvar" data-i18n="footer.tagline" style="margin:12px 0 0;max-width:20rem">Archive images, GIFs and videos into collections, with hover zoom and a local library.</p>
       </div>
       <div class="foot-col">
-        <h3 class="title-m">Explore</h3>
-        <a class="body-m" href="#gallery">Gallery</a>
-        <a class="body-m" href="#features">Features</a>
-        <a class="body-m" href="#privacy">Privacy</a>
+        <h3 class="title-m" data-i18n="footer.explore">Explore</h3>
+        <a class="body-m" data-i18n="nav.gallery" href="#gallery">Gallery</a>
+        <a class="body-m" data-i18n="nav.features" href="#features">Features</a>
+        <a class="body-m" data-i18n="nav.privacy" href="#privacy">Privacy</a>
       </div>
       <div class="foot-col">
         <h3 class="title-m">AllTab</h3>
-        <a class="body-m" href="https://alltab.pages.dev/">AllTab website</a>
-        <a class="body-m" href="https://alltab.pages.dev/donate.html">Donate to AllTab</a>
-        <a class="body-m" href="https://chromewebstore.google.com/detail/ipgjkljonmehebcgcbinidmlcioabdog">AllTab on the Chrome Web Store</a>
-        <a class="body-m" href="https://alltabteam.github.io/alltab-extensions/">AllTab Labs extensions</a>
-        <a class="body-m" href="https://alltabteam.github.io/extensions-privacy/">All extensions</a>
+        <a class="body-m" data-i18n="footer.website" href="https://alltab.pages.dev/">AllTab website</a>
+        <a class="body-m" data-i18n="footer.donate" href="https://alltab.pages.dev/donate.html">Donate to AllTab</a>
+        <a class="body-m" data-i18n="promo.btn_store" href="https://chromewebstore.google.com/detail/ipgjkljonmehebcgcbinidmlcioabdog">AllTab on the Chrome Web Store</a>
+        <a class="body-m" data-i18n="footer.labs_extensions" href="https://alltabteam.github.io/alltab-extensions/">AllTab Labs extensions</a>
+        <a class="body-m" data-i18n="footer.all_extensions" href="https://alltabteam.github.io/extensions-privacy/">All extensions</a>
       </div>
       <div class="foot-col">
-        <h3 class="title-m">Support</h3>
-        <a class="body-m" href="https://alltab.pages.dev/">Contact AllTab</a>
-        <a class="body-m" href="https://alltabteam.github.io/extensions-privacy/#mymultimediaarchive">Privacy policy</a>
+        <h3 class="title-m" data-i18n="nav.support">Support</h3>
+        <a class="body-m" data-i18n="footer.contact" href="https://alltab.pages.dev/">Contact AllTab</a>
+        <a class="body-m" data-i18n="footer.privacy_policy" href="https://alltabteam.github.io/extensions-privacy/#mymultimediaarchive">Privacy policy</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span class="body-m onvar">© 2026 AllTab</span>
-      <span class="body-m onvar">No trackers · No third-party resources</span>
+      <span class="body-m onvar" data-i18n="footer.trackers">No trackers · No third-party resources</span>
     </div>
   </div>
 </footer>
@@ -399,5 +422,6 @@
   });
 })();
 </script>
+<script src="i18n.js"></script>
 </body>
 </html>
