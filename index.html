@@ -91,12 +91,11 @@
   .card .ico svg{width:22px;height:22px;stroke:var(--md-on-secondary-container);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
   .card h3{margin:2px 0 6px}
   .card p{margin:0}
-  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  @media (max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}}
-  @media (max-width:560px){.gallery{grid-template-columns:1fr}}
-  .tile{margin:0;background:var(--md-surface);border:1px solid var(--md-outline-variant);border-radius:16px;overflow:hidden}
-  .tile img{width:100%;height:210px;object-fit:cover;display:block}
-  .tile figcaption{padding:10px 14px 14px}
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media (max-width:800px){.gallery{grid-template-columns:1fr}}
+  .tile{margin:0}
+  .tile img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--md-outline-variant)}
+  .tile figcaption{padding:10px 4px 0;text-align:center}
   .promo{background:var(--md-primary-container);color:var(--md-on-primary-container);border-radius:28px;padding:44px 40px;text-align:center}
   @media (max-width:640px){.promo{padding:32px 24px}}
   .promo .body-l{max-width:38rem;margin:12px auto 0}
@@ -170,12 +169,8 @@
       <p class="body-l onvar">Collections and archived items — everything stored locally, organized your way.</p>
     </div>
     <div class="gallery">
-      <figure class="tile"><img src="assets/crop-collections-1.png" alt="Collections view detail" width="640" height="400" loading="lazy"><figcaption class="label-l onvar">Collections at a glance</figcaption></figure>
-      <figure class="tile"><img src="assets/crop-collections-2.png" alt="Collections detail view" width="640" height="400" loading="lazy"><figcaption class="label-l onvar">Categories, tidy by default</figcaption></figure>
-      <figure class="tile"><img src="assets/crop-items-1.png" alt="Archived items grid detail" width="640" height="400" loading="lazy"><figcaption class="label-l onvar">Items with thumbnails</figcaption></figure>
-      <figure class="tile"><img src="assets/crop-items-2.png" alt="Archived items detail view" width="640" height="400" loading="lazy"><figcaption class="label-l onvar">Your library, on your device</figcaption></figure>
-      <figure class="tile"><img src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Collections — full view</figcaption></figure>
-      <figure class="tile"><img src="assets/02-items.png" alt="MyMultimediaArchive items grid" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Items — full view</figcaption></figure>
+      <figure class="tile"><img src="assets/01-collections.png" alt="MyMultimediaArchive collections view" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Collections — your local library at a glance</figcaption></figure>
+      <figure class="tile"><img src="assets/02-items.png" alt="MyMultimediaArchive items grid" width="1280" height="800" loading="lazy"><figcaption class="label-l onvar">Items — archived media with thumbnails</figcaption></figure>
     </div>
   </section>
 
